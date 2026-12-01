@@ -15,3 +15,10 @@ def divide(a, b):
     return a / b
 
 print(divide(10, 2))
+
+
+def power(a, b):
+    return a ** b
+
+print(power(2, 3))
+print("Welcome to Git!")
